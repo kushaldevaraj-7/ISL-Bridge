@@ -1,0 +1,71 @@
+{
+  "experiments": [
+    {
+      "name": "runtime_benchmark",
+      "status": "measured",
+      "run_at": "2026-11-07T11:09:38+00:00",
+      "outputs": [
+        "runtime_benchmark.json"
+      ],
+      "notes": "8 real ISL-CSLTR frames; enhancement and MediaPipe latencies measured on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.",
+      "metrics": {
+        "enhancement_mean_ms_640_bright": 27.425,
+        "landmarks_mean_ms_640": 127.049
+      }
+    },
+    {
+      "name": "runtime_benchmark",
+      "status": "measured",
+      "run_at": "2026-11-07T11:10:04+00:00",
+      "outputs": [
+        "runtime_benchmark.json"
+      ],
+      "notes": "4 real ISL-CSLTR frames; enhancement and MediaPipe latencies measured on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.",
+      "metrics": {
+        "enhancement_mean_ms_640_bright": 10.766,
+        "landmarks_mean_ms_640": 125.741
+      }
+    },
+    {
+      "name": "lowlight_benchmark",
+      "status": "measured",
+      "run_at": "2026-11-07T11:10:20+00:00",
+      "outputs": [
+        "lowlight_benchmark.json"
+      ],
+      "notes": "6 real ISL-CSLTR frames with controlled attenuation; downstream MediaPipe rates included.",
+      "metrics": {
+        "moderate_dim_brightness_gain": 82.51,
+        "dim_brightness_gain": 96.05,
+        "very_dark_brightness_gain": 92.05
+      }
+    },
+    {
+      "name": "integration_eval",
+      "status": "measured",
+      "run_at": "2026-11-07T11:10:39+00:00",
+      "outputs": [
+        "integration_eval.json"
+      ],
+      "notes": "7/7 end-to-end steps passed.",
+      "metrics": {
+        "passed": 7,
+        "failed": 0
+      }
+    },
+    {
+      "name": "recognition_eval",
+      "status": "measured",
+      "run_at": "2026-11-10T11:06:25+00:00",
+      "outputs": [
+        "recognition_eval.json"
+      ],
+      "notes": "Leave-one-sample-out on a single signer. This measures template sensitivity, not signer generalisation.",
+      "metrics": {
+        "top1_accuracy": 0.5,
+        "macro_f1": 0.619,
+        "coverage": 0.5
+      }
+    }
+  ]
+}

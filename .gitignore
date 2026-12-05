@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------- Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# ------------------------------------------------------------------- Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# --------------------------------------------------------------- Secrets
+.env
+.env.local
+
+# ----------------------------------------------------------- Local state
+# Recognition history, enrolment samples and generated audio are local data.
+data/app.db
+data/app.db-shm
+data/app.db-wal
+data/audio/
+data/uploads/
+datasets/processed/
+
+# --------------------------------------------------------------- Big data
+# The ISL-CSLTR archive (8.3 GB) and downloaded model weights are not source.
+datasets/raw/*.zip
+datasets/raw/*/
+models/checkpoints/**/*.task
+models/checkpoints/**/*.onnx
+models/checkpoints/**/*.pt
+models/checkpoints/**/*.h5
+
+# ------------------------------------------------------------ OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local backups and enrollment recordings
+backups/

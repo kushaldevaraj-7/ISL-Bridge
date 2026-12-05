@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "language": "en",
+  "note": "Only clips that the project team has recorded/obtained with permission and marked verified may be shown as ISL. Empty entries are intentionally reported as unsupported. ISL phrase order and grammar are not word-for-word English; the isl_gloss field is an approximate gloss, not a translation.",
+  "reference": "Indian Sign Language Research and Training Centre (ISLRTC), https://islrtc.nic.in/",
+  "phrases": [
+    {
+      "id": "hello",
+      "text": "Hello",
+      "aliases": [
+        "hi",
+        "hey",
+        "namaste"
+      ],
+      "isl_gloss": "HELLO",
+      "video": null,
+      "description": "A greeting used when meeting someone.",
+      "source": "External YouTube embed, https://youtu.be/yBQA3coUjH0 — uploaded by Indian Sign Language Research and Training Centre (ISLRTC), https://www.youtube.com/@ISLRTC (channel of record confirmed via YouTube oEmbed title/author metadata). Pending human comparison against an ISLRTC reference before it may be marked verified.",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": true,
+      "available": false,
+      "language": "en",
+      "youtube_id": "yBQA3coUjH0",
+      "updated_at": "2026-11-10T08:36:16+00:00"
+    },
+    {
+      "id": "good_morning",
+      "text": "Good morning",
+      "aliases": [
+        "morning"
+      ],
+      "isl_gloss": "GOOD MORNING",
+      "video": null,
+      "description": "Morning greeting.",
+      "source": "Official ISLRTC YouTube channel",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": true,
+      "available": false,
+      "language": "en",
+      "youtube_id": "L37McuHckSI",
+      "updated_at": "2026-11-10T09:23:42+00:00"
+    },
+    {
+      "id": "how_are_you",
+      "text": "How are you?",
+      "aliases": [
+        "how are you doing",
+        "how do you do"
+      ],
+      "isl_gloss": "YOU HOW",
+      "video": null,
+      "description": "Asking about someone's wellbeing. ISL phrase order differs from English.",
+      "source": "To be recorded and verified by the project team against a certified ISL demonstration.",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": false,
+      "available": false,
+      "language": "en"
+    },
+    {
+      "id": "thank_you",
+      "text": "Thank you",
+      "aliases": [
+        "thanks",
+        "thankyou"
+      ],
+      "isl_gloss": "THANK YOU",
+      "video": null,
+      "description": "Expressing gratitude.",
+      "source": "Official ISLRTC YouTube channel",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": true,
+      "available": false,
+      "language": "en",
+      "youtube_id": "wK8amEJAK1Y",
+      "updated_at": "2026-11-10T09:32:46+00:00"
+    },
+    {
+      "id": "help",
+      "text": "HELP",
+      "aliases": [],
+      "isl_gloss": "HELP",
+      "video": null,
+      "description": "A standalone HELP sign used to request assistance.",
+      "source": "To be recorded and verified by the project team against a certified ISL demonstration.",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": false,
+      "available": false,
+      "language": "en"
+    },
+    {
+      "id": "what_is_your_name",
+      "text": "What is your name?",
+      "aliases": [
+        "your name",
+        "what's your name"
+      ],
+      "isl_gloss": "YOUR NAME WHAT",
+      "video": null,
+      "description": "Asking for someone's name.",
+      "source": "To be recorded and verified by the project team against a certified ISL demonstration.",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": false,
+      "available": false,
+      "language": "en"
+    },
+    {
+      "id": "my_name_is",
+      "text": "My name is ...",
+      "aliases": [
+        "my name is",
+        "i am"
+      ],
+      "isl_gloss": "MY NAME",
+      "video": null,
+      "description": "Introducing oneself. A name would normally be fingerspelt or signed separately.",
+      "source": "To be recorded and verified by the project team against a certified ISL demonstration.",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": false,
+      "available": false,
+      "language": "en"
+    },
+    {
+      "id": "where_are_you_going",
+      "text": "Where are you going?",
+      "aliases": [
+        "where going",
+        "where do you go"
+      ],
+      "isl_gloss": "YOU GO WHERE",
+      "video": null,
+      "description": "Asking about someone's destination.",
+      "source": "To be recorded and verified by the project team against a certified ISL demonstration.",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": false,
+      "available": false,
+      "language": "en"
+    },
+    {
+      "id": "goodbye",
+      "text": "Goodbye",
+      "aliases": [
+        "bye",
+        "see you",
+        "see you later"
+      ],
+      "isl_gloss": "GOODBYE",
+      "video": null,
+      "description": "Farewell.",
+      "source": "To be recorded and verified by the project team against a certified ISL demonstration.",
+      "reference_url": "https://islrtc.nic.in/",
+      "verified": false,
+      "available": false,
+      "language": "en"
+    }
+  ],
+  "updated_at": "2026-11-10T09:33:29+00:00"
+}

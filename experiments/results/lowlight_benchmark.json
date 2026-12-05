@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-11-07T11:10:20+00:00",
+  "experiment": "lowlight_benchmark",
+  "status": "measured",
+  "frame_source": {
+    "kind": "real",
+    "dataset": "ISL-CSLTR (Indian Sign Language Corpus)",
+    "reference": "https://data.mendeley.com/datasets/4xrzbz8kbk/1",
+    "archive": "datasets\\raw\\isl_csltr.zip",
+    "split": "Frames_Word_Level",
+    "selection": "one middle frame from evenly spaced word folders",
+    "labels": [
+      "A LOT",
+      "DIFFERENCE",
+      "HELP",
+      "POUR",
+      "TAKE TIME",
+      "YOU"
+    ],
+    "frames": 6,
+    "resolution": "640x480"
+  },
+  "hardware": {
+    "platform": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "note": "Target laptop: Intel Core i5-13450HX, 16 GB RAM, RTX 3050 6 GB. The pipeline runs on CPU and does not use the GPU."
+  },
+  "protocol": {
+    "simulation": "Real bright ISL-CSLTR frames were multiplied by alpha (0.35/0.18/0.08) and given Gaussian sensor noise (sigma=3.5) because no low-light ISL corpus is available. This is a controlled degradation, not real low-light footage.",
+    "enhancement": "auto mode: gamma towards target luma, CLAHE on LAB L, bilateral denoise when noisy",
+    "downstream_check": "MediaPipe Holistic on the attenuated frame and the enhanced frame",
+    "correlation": "normalised cross-correlation of grayscale structure with the original bright frame"
+  },
+  "levels": [
+    {
+      "level": "moderate_dim",
+      "attenuation_alpha": 0.35,
+      "frames": 6,
+      "mean_before_luma": 55.19,
+      "mean_brightness_gain": 82.51,
+      "mean_contrast_gain": 14.61,
+      "mean_noise_before": 22.24,
+      "mean_noise_after": 23.73,
+      "mean_correlation_with_original": 0.85,
+      "mean_gamma": 0.418,
+      "clahe_rate": 1.0,
+      "denoise_rate": 1.0,
+      "mean_processing_ms": 63.116,
+      "p95_processing_ms": 178.381,
+      "pose_rate_before": 1.0,
+      "pose_rate_after": 1.0,
+      "hand_rate_before": 0.667,
+      "hand_rate_after": 0.833
+    },
+    {
+      "level": "dim",
+      "attenuation_alpha": 0.18,
+      "frames": 6,
+      "mean_before_luma": 28.39,
+      "mean_brightness_gain": 96.05,
+      "mean_contrast_gain": 19.55,
+      "mean_noise_before": 20.76,
+      "mean_noise_after": 47.94,
+      "mean_correlation_with_original": 0.752,
+      "mean_gamma": 0.35,
+      "clahe_rate": 1.0,
+      "denoise_rate": 1.0,
+      "mean_processing_ms": 121.857,
+      "p95_processing_ms": 136.825,
+      "pose_rate_before": 1.0,
+      "pose_rate_after": 1.0,
+      "hand_rate_before": 0.167,
+      "hand_rate_after": 0.667
+    },
+    {
+      "level": "very_dark",
+      "attenuation_alpha": 0.08,
+      "frames": 6,
+      "mean_before_luma": 12.57,
+      "mean_brightness_gain": 92.05,
+      "mean_contrast_gain": 25.14,
+      "mean_noise_before": 20.27,
+      "mean_noise_after": 122.56,
+      "mean_correlation_with_original": 0.573,
+      "mean_gamma": 0.35,
+      "clahe_rate": 1.0,
+      "denoise_rate": 1.0,
+      "mean_processing_ms": 119.063,
+      "p95_processing_ms": 133.888,
+      "pose_rate_before": 1.0,
+      "pose_rate_after": 1.0,
+      "hand_rate_before": 0.0,
+      "hand_rate_after": 0.333
+    }
+  ],
+  "notes": [
+    "Brightness gain alone is not evidence of better recognition; the pose/hand rates are the downstream signal.",
+    "The correlation column shows how much structure is preserved relative to the original frame."
+  ]
+}

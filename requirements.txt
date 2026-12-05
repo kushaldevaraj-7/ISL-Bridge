@@ -1,0 +1,23 @@
+# ISL Bridge backend requirements
+# Python 3.14 on Windows 11. Verified with the pinned versions below.
+
+# Web API
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.33
+pydantic==2.14.3
+pydantic-settings==2.16.2
+
+# Vision / numerics
+numpy==2.5.4
+opencv-contrib-python==5.0.0.93
+mediapipe==0.10.35
+
+# Text-to-speech (Windows SAPI5)
+pyttsx3==2.99
+pywin32==312; sys_platform == "win32"
+
+# Tests and evaluation scripts
+pytest==9.2.0
+httpx==0.28.1
+websockets==17.4

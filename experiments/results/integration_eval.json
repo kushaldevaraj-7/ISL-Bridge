@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-11-07T11:10:39+00:00",
+  "experiment": "integration_eval",
+  "status": "measured",
+  "frame_source": {
+    "word_frames": {
+      "kind": "real",
+      "dataset": "ISL-CSLTR (Indian Sign Language Corpus)",
+      "reference": "https://data.mendeley.com/datasets/4xrzbz8kbk/1",
+      "archive": "datasets\\raw\\isl_csltr.zip",
+      "split": "Frames_Word_Level",
+      "selection": "one middle frame from evenly spaced word folders",
+      "labels": [
+        "A LOT",
+        "MEDICINE",
+        "YOU"
+      ],
+      "frames": 3,
+      "resolution": "640x480"
+    },
+    "sentence_sequence": {
+      "kind": "real",
+      "dataset": "ISL-CSLTR (Indian Sign Language Corpus)",
+      "reference": "https://data.mendeley.com/datasets/4xrzbz8kbk/1",
+      "split": "Frames_Sentence_Level",
+      "folder": "ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/1",
+      "frames": 12,
+      "resolution": "640x480"
+    }
+  },
+  "hardware": {
+    "platform": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "note": "Target laptop: Intel Core i5-13450HX, 16 GB RAM, RTX 3050 6 GB. The pipeline runs on CPU and does not use the GPU."
+  },
+  "protocol": "The real FastAPI app was started in-process with an isolated data directory and exercised through its HTTP/WebSocket interfaces.",
+  "steps": [
+    {
+      "step": "REST health and component status",
+      "passed": true,
+      "latency_ms": 756.45,
+      "details": {
+        "status": "ok",
+        "recognizer": "dtw-template",
+        "tts_voices": 2,
+        "library_phrases": 10
+      },
+      "error": null
+    },
+    {
+      "step": "Speech text -> ISL phrase match (backend)",
+      "passed": true,
+      "latency_ms": 66.76,
+      "details": {
+        "phrase": "Thank you",
+        "score": 1.0,
+        "supported": false,
+        "honest_reason": "Phrase exists in the library, but no verified ISL clip has been added yet."
+      },
+      "error": null
+    },
+    {
+      "step": "Text -> speech synthesis and audio playback",
+      "passed": true,
+      "latency_ms": 316.97,
+      "details": {
+        "duration_s": 3.16,
+        "sample_rate": 22050,
+        "audio_bytes": 139582,
+        "backend": "pyttsx3/SAPI5"
+      },
+      "error": null
+    },
+    {
+      "step": "Live WebSocket frame round-trip (real ISL frames)",
+      "passed": true,
+      "latency_ms": 229.65,
+      "details": {
+        "frames": 3,
+        "server_total_ms_mean": 222.38,
+        "server_total_ms_max": 311.99,
+        "pose_frames": 3,
+        "frames_with_hands": 3,
+        "note": "Recognition output is empty until signs are enrolled; the pipeline itself is exercised."
+      },
+      "error": null
+    },
+    {
+      "step": "Prerecorded ISL video analysis",
+      "passed": true,
+      "latency_ms": 1905.91,
+      "details": {
+        "frames_processed": 6,
+        "pose_frame_ratio": 1.0,
+        "hand_frame_ratio": 0.833,
+        "glosses": [],
+        "warnings": [
+          "No signs were recognised. The recogniser needs enrolled signs, clear movement and a signed vocabulary that matches the enrolment labels."
+        ]
+      },
+      "error": null
+    },
+    {
+      "step": "Recognition history create/list/clear",
+      "passed": true,
+      "latency_ms": 109.03,
+      "details": {
+        "created_id": 1,
+        "listed": 1,
+        "cleared": 1
+      },
+      "error": null
+    },
+    {
+      "step": "Evaluation endpoint reports measured/not-run honestly",
+      "passed": true,
+      "latency_ms": 15.18,
+      "details": {
+        "not_run": [
+          "runtime_benchmark",
+          "lowlight_benchmark",
+          "recognition_eval",
+          "integration_eval"
+        ],
+        "results_dir": "C:\\Users\\mvkas\\AppData\\Local\\Temp\\isl-integration-pu9eg1xg\\experiments"
+      },
+      "error": null
+    }
+  ],
+  "summary": {
+    "steps": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  "not_automated": [
+    "Browser microphone speech-recognition accuracy: Web Speech API is browser-side and no audio device is available to the script.",
+    "Real webcam capture: no camera is available to the automation environment.",
+    "Signed-word accuracy: requires enrolled signs; measured separately by scripts/evaluate_recognition.py.",
+    "Real low-light footage: the low-light experiment uses controlled attenuation of real ISL frames."
+  ]
+}

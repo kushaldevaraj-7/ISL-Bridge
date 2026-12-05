@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-11-10T11:06:25+00:00",
+  "experiment": "recognition_eval",
+  "status": "measured",
+  "protocol": {
+    "name": "leave-one-sample-out",
+    "description": "Leave-one-sample-out on a single signer. This measures template sensitivity, not signer generalisation.",
+    "samples": 10,
+    "labels": 3,
+    "signers": 0,
+    "max_distance": 0.62,
+    "min_margin": 0.035,
+    "score_semantics": "DTW match score, not a calibrated probability"
+  },
+  "metrics": {
+    "queries": 10,
+    "accepted": 5,
+    "correct": 5,
+    "coverage": 0.5,
+    "top1_accuracy": 0.5,
+    "accepted_accuracy": 1.0,
+    "macro_f1": 0.619
+  },
+  "per_label": [
+    {
+      "label": "HELLO",
+      "support": 4,
+      "correct": 3,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571
+    },
+    {
+      "label": "HELP",
+      "support": 3,
+      "correct": 1,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    },
+    {
+      "label": "THANK_YOU",
+      "support": 3,
+      "correct": 1,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    }
+  ],
+  "confusion": {
+    "HELLO": {
+      "HELLO": 3,
+      "__rejected__": 1
+    },
+    "HELP": {
+      "HELP": 1,
+      "__rejected__": 2
+    },
+    "THANK_YOU": {
+      "THANK_YOU": 1,
+      "__rejected__": 2
+    }
+  },
+  "notes": [
+    "A rejected prediction is counted as wrong for top-1 accuracy.",
+    "Macro F1 gives every evaluated label equal weight regardless of support.",
+    "False-accept rate on genuinely unknown signs is not reported unless unknown-sign recordings exist; time-reversed or synthetic negatives would not be valid substitutes."
+  ]
+}
